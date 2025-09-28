@@ -1,0 +1,129 @@
+.container-rr {
+  max-width: 1200px;
+  margin: auto;
+  padding: 20px;
+  direction: rtl;
+  font-family: sans-serif;
+}
+
+.header {
+  margin-bottom: 20px;
+}
+.header h2 {
+  font-size: 24px;
+  font-weight: bold;
+}
+.header p {
+  color: #555;
+}
+
+.actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+.search {
+  width: 350px;
+  padding: 8px 12px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
+
+.btn-group {
+  display: flex;
+  gap: 10px;
+}
+.btn {
+  padding: 8px 14px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+}
+.btn.primary {
+  background: #2563eb;
+  color: white;
+}
+.btn.primary:hover {
+  background: #1d4ed8;
+}
+.btn.outline {
+  border: 1px solid #ddd;
+  background: #fff;
+}
+.btn.outline:hover {
+  background: #f3f4f6;
+}
+
+.card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 15px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+}
+
+.products-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+.products-table th,
+.products-table td {
+  padding: 12px;
+  border-bottom: 1px solid #eee;
+  text-align: center;
+}
+.products-table th {
+  font-weight: bold;
+  background: #f9fafb;
+}
+
+.product-info {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: #2563eb;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+}
+
+.caption {
+  font-size: 12px;
+  color: #777;
+}
+
+.chip {
+  display: inline-block;
+  padding: 3px 8px;
+  border-radius: 8px;
+  font-size: 12px;
+  background: #e5e7eb;
+}
+.chip.outline {
+  border: 1px solid #2563eb;
+  background: white;
+  color: #2563eb;
+}
+
+.actions-inline {
+  display: flex;
+  gap: 6px;
+  justify-content: center;
+}
+.icon-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+}
+.icon-btn.view { color: #2563eb; }
+.icon-btn.edit { color: #f59e0b; }
+.icon-btn.delete { color: #ef4444; }

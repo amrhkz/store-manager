@@ -1,0 +1,124 @@
+.sidebar {
+  position: fixed;
+  top: 0;
+  right: 0;
+  height: 100vh;
+  width: 320px;
+  transition: 0.5s;
+  z-index: 2;
+  background: var(--card);
+  box-shadow: var(--shadow);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.sidebar > .header {
+  background: linear-gradient(135deg, #6366f1 0%, #8b5cf6 100%);
+  padding: 24px;
+}
+.sidebar > .header > .title {
+  display: flex;
+  flex-direction: column;
+}
+.sidebar > .header > .title > .title {
+  font-size: 18px;
+}
+.sidebar > .header > .title > .desc {
+  font-size: 14px;
+}
+.sidebar > .header > .logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  background: rgba(255, 255, 255, 0.2);
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  border-radius: 25px;
+}
+.sidebar .menu-list {
+  min-height: 500px;
+  height: 100%;
+  overflow: auto;
+}
+.sidebar .menu-list .menu-group {
+  display: flex;
+  flex-direction: column;
+}
+.sidebar .menu-list .menu-group .menu-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  cursor: pointer;
+  padding: 12px;
+}
+.sidebar .menu-list .menu-group .menu-items {
+  display: none;
+  height: 0px;
+}
+.sidebar .menu-list .menu-group .menu-items.open {
+  height: 100%;
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+.sidebar .menu-list .menu-group .menu-items .menu-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.sidebar .shortcuts {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 24px;
+  background: var(--border);
+}
+.sidebar .shortcuts > .items {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 24px;
+}
+.sidebar .shortcuts > .items > .icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 6px;
+  border-radius: 6px;
+  background: linear-gradient(135deg, #6366f1 0%, #8b5cf6 100%);
+}
+.sidebar .shortcuts > .items > .icon > i {
+  color: #fff;
+}
+
+.sidebar .menu-list .menu-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+.sidebar .menu-list .menu-header:hover {
+  background: var(--border);
+  border-radius: 6px;
+}
+.sidebar .menu-list .menu-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px;
+  cursor: pointer;
+  transition: background 0.3s, color 0.3s;
+}
+
+.sidebar .menu-list .menu-header.active {
+  background: var(--border);
+  color: #6366f1;
+  font-weight: bold;
+}

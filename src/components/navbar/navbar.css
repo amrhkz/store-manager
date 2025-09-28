@@ -1,0 +1,141 @@
+.navbar {
+  position: sticky;
+  right: 320px;
+  top: 0;
+  background: var(--card);
+  padding: 12px 24px;
+  box-shadow: var(--shadow);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  width: 100%;
+  max-width: calc(100% - 320px);
+  z-index: 998;
+}
+.navbar > .search-field {
+  width: 100%;
+  max-width: 480px;
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  background: var(--border);
+  border-radius: 25px;
+  padding: 6px;
+  position: relative;
+}
+.navbar > .search-field > input {
+  width: 100%;
+  outline: none;
+}
+.search-dropdown {
+  position: absolute;
+  background: var(--card);
+  box-shadow: var(--shadow);
+  border-radius: 8px;
+  top: 45px;
+  width: 475px;
+  z-index: 999;
+  max-height: 200px;
+  overflow-y: auto;
+}
+
+.search-item {
+  padding: 8px 12px;
+  cursor: pointer;
+}
+
+.search-item:hover {
+  background: var(--border);
+}
+
+.navbar > h6 {
+  font-weight: 700;
+  min-width: fit-content;
+}
+.navbar > .controls {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+.navbar > .controls > a {
+  display: flex;
+  align-items: center;
+}
+.navbar > .controls > i{
+  cursor: pointer;
+}
+/* Notification Dropdown */
+.notification-wrapper {
+  position: relative;
+  
+}
+
+.icon-with-badge {
+  position: relative;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+}
+
+.icon-with-badge .badge {
+  position: absolute;
+  top: -6px;
+  right: -6px;
+  background: #ef4444;
+  color: #fff;
+  font-size: 11px;
+  padding: 2px 6px;
+  border-radius: 12px;
+}
+
+.notification-dropdown {
+  position: absolute;
+  top: 48px;
+  left: 0;
+  width: 240px;
+  background: var(--card);
+  box-shadow: var(--shadow);
+  border-radius: 8px;
+  overflow: hidden;
+  z-index: 1000;
+}
+
+.notification-dropdown .title {
+  padding: 12px;
+  font-weight: bold;
+  border-bottom: 1px solid var(--border);
+}
+
+.notification-dropdown .list {
+  display: flex;
+  flex-direction: column;
+  max-height: 300px;
+  overflow-y: auto;
+}
+
+.notification-dropdown .notification-item {
+  padding: 10px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  cursor: pointer;
+  transition: background 0.2s;
+  font-size: 12px;
+}
+
+.notification-dropdown .notification-item:hover {
+  background: var(--border);
+}
+
+.notification-dropdown .notification-item small {
+  font-size: 10px;
+  color: gray;
+}
+
+.notification-dropdown .notification-empty {
+  padding: 16px;
+  text-align: center;
+  color: gray;
+  font-size: 14px;
+}

@@ -1,0 +1,85 @@
+.chip {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 4px 10px;
+  width: 100px;
+  border-radius: 12px;
+  font-size: 12px;
+  color: #fff;
+}
+.chip.completed {
+  background: #d1fae5;
+  color: #065f46;
+}
+.chip.processing {
+  background: #fef9c3;
+  color: #92400e;
+}
+.chip.pending {
+  background: #dbeafe;
+  color: #1e40af;
+}
+.chip.cancelled {
+  background: #fee2e2;
+  color: #b91c1c;
+}
+.chip.vip {
+  background: #fef3c7;
+  color: #92400e;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+.chip.active {
+  background: #dcfce7;
+  color: #166534;
+}
+.chip.inactive {
+  background: #f3f4f6;
+  color: #374151;
+}
+.chip.available {
+  background: #dcfce7;
+  color: #166534;
+}
+.chip.warning {
+  background: #fff7ed;
+  color: #9a3412;
+}
+.chip.danger {
+  background: #fee2e2;
+  color: #991b1b;
+}
+.chip.high {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.chip.medium {
+  background: #fef9c3;
+  color: #854d0e;
+}
+
+.chip.low {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+.chip.unknown {
+  background: #f3f4f6;
+  color: #374151;
+}
+.chip.admin {
+  background: #e0e7ff;
+  color: #3730a3;
+}
+
+.chip.sales {
+  background: #fef9c3;
+  color: #854d0e;
+}
+
+.chip.warehouse {
+  background: #cffafe;
+  color: #155e75;
+}

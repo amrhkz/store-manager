@@ -1,0 +1,48 @@
+.physical-barcode-scanner {
+  background: var(--card);
+  border-radius: 12px;
+  padding: 24px;
+}
+.physical-barcode-scanner > .content {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.physical-barcode-scanner > .content > h6 {
+  font-weight: 700;
+}
+.physical-barcode-scanner > .content > .input-field {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+.physical-barcode-scanner > .content > .input-field > input {
+  width: 100%;
+  min-width: 124px;
+  height: 36px;
+  border-radius: 6px;
+  outline: none;
+  border: 1px solid var(--border);
+  padding: 24px;
+}
+
+.physical-barcode-scanner > .content > .input-field > button {
+  min-width: 124px;
+  height: 36px;
+  border-radius: 6px;
+  background: var(--border);
+  cursor: pointer;
+}
+.physical-barcode-scanner > .content > .input-field > button:hover {
+  background: var(--second);
+}
+.physical-barcode-scanner > .content > .product-list {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.physical-barcode-scanner > .content > .product-list > li {
+  background: var(--border);
+  padding: 24px;
+  border-radius: 6px;
+}

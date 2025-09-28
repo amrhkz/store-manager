@@ -1,0 +1,6 @@
+.container-x {
+  position: absolute;
+  left: 0;
+  min-width: calc(100% - 320px);
+  padding: 24px;
+}
